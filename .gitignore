@@ -1,0 +1,26 @@
+# 内部作業メモリ・監査メモ（Public公開除外）
+progress.md
+*_audit.md
+
+# Google Apps Script / clasp ローカル認証・設定
+.clasp.json
+.clasprc.json
+
+# 環境変数・秘密情報
+.env
+.env.*
+*.pem
+*.key
+
+# OS・エディタ・一時ファイル・ログ
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+*~
+tmp/
+backups/
+node_modules/
+.vscode/
+.idea/
